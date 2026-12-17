@@ -1,0 +1,19 @@
+{
+  "name": "doomsday-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Express API for the Doomsday knowledge hub",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:setup": "node src/config/setupDb.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "pg": "^8.13.0"
+  }
+}
